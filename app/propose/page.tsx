@@ -170,7 +170,7 @@ export default function ProposePage() {
                 />
 
                 <h1 style={{ fontSize: '2.5rem', marginBottom: '3rem', color: 'var(--rose-600)' }}>
-                    Will you be my Valentine?
+                    Prapanja, will you be mine?
                 </h1>
 
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2rem', flexWrap: 'wrap', width: '100%' }}>
